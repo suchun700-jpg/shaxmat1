@@ -1,0 +1,19 @@
+{
+  "name": "qoravul-bot",
+  "version": "2.0.0",
+  "description": "Groq AI bilan kuchli Telegram guruh moderatori",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.8.0",
+    "node-telegram-bot-api": "^0.66.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "author": "Sinov",
+  "license": "ISC"
+}
